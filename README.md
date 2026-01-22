@@ -1,73 +1,47 @@
-# Welcome to your Lovable project
+# Isave
 
-## Project info
+Isave is a personal finance and budgeting application designed to help users manage their money intelligently and efficiently.
+It allows individuals to track income and expenses, plan budgets, set savings goals, and gain clear financial insights — all in one place.
 
-**URL**: https://lovable.dev/projects/f57f84ba-56c2-4aa5-bd1d-0f19d5ef2b7f
+The platform integrates Supabase for authentication and data management, MTN MoMo for mobile money transactions, and AI-powered features to help users better understand and improve their financial habits.
 
-## How can I edit this code?
+# Features
 
-There are several ways of editing your application.
+Budget tracking: bills, debts, income, expenses, investments, savings
 
-**Use Lovable**
+User authentication & role management via Supabase
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f57f84ba-56c2-4aa5-bd1d-0f19d5ef2b7f) and start prompting.
+MTN MoMo payment integration
 
-Changes made via Lovable will be committed automatically to this repo.
+AI-powered insights and automation
 
-**Use your preferred IDE**
+Fully responsive UI
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Easy to run and develop locally
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+# Setup
 
-Follow these steps:
+Clone the repo
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+git clone https://github.com/thealphamich/Isave.git
+cd Isave
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm install
+
+
+# Configure environment variables
+Copy .env.local.example to .env.local and fill in your keys:
+
+cp .env.local.example .env.local
+
+
+# Run the development server
+
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Access at http://localhost:8082 (or your configured port)
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/f57f84ba-56c2-4aa5-bd1d-0f19d5ef2b7f) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
