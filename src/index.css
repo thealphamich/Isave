@@ -1,0 +1,224 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;         /* #FFFFFF - light bg */
+    --foreground: 0 0% 10%;          /* #1A1A1A - light text */
+    --card: 0 0% 98%;                /* #FAFAFA - light surface */
+    --card-foreground: 0 0% 10%;     /* #1A1A1A - light text */
+    --popover: 0 0% 95%;             /* #F2F2F2 - light surface2 */
+    --popover-foreground: 0 0% 10%;  /* #1A1A1A - light text */
+    --primary: 217 91% 60%;          /* #2563EB - AI blue from */
+    --primary-foreground: 255 255 255;
+    --secondary: 207 37% 85%;        /* light accent */
+    --secondary-foreground: 0 0% 10%;
+    --muted: 0 0% 95%;               /* #F2F2F2 - light surface2 */
+    --muted-foreground: 220 6% 43%;  /* #6B7280 - light muted */
+    --accent: 207 37% 85%;           /* light accent */
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84% 60%;        /* #EF4444 - danger */
+    --destructive-foreground: 255 255 255;
+    --border: 0 0% 90%;              /* #E5E5E5 - light line */
+    --input: 0 0% 90%;               /* #E5E5E5 - light line */
+    --ring: 217 91% 60%;             /* #2563EB - AI blue from */
+    --chart-1: 217 91% 60%;          /* #2563EB - AI blue from */
+    --chart-2: 217 91% 40%;          /* #1E40AF - AI blue to */
+    --chart-3: 142 71% 45%;          /* #22C55E - success */
+    --chart-4: 0 84% 60%;            /* #EF4444 - danger */
+    --chart-5: 38 92% 50%;           /* #F59E0B - warning */
+    --success: 142 71% 45%;          /* #22C55E - success */
+    --success-foreground: 255 255 255;
+    --warning: 38 92% 50%;           /* #F59E0B - warning */
+    --warning-foreground: 255 255 255;
+    --radius: 16px;
+    
+    /* Brand tokens - light mode */
+    --surface2: 0 0% 95%;            /* #F2F2F2 - light surface2 */
+    --line2: 0 0% 85%;               /* #D9D9D9 - light line2 */
+    --accent-hover: 207 37% 75%;     /* light accentHover */
+    --cta-from: 217 91% 60%;         /* #2563EB - AI blue from */
+    --cta-to: 217 91% 40%;           /* #1E40AF - AI blue to */
+    
+    /* Sidebar tokens */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 207 37% 85%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 217 91% 60%;
+  }
+
+  .dark {
+    --background: 0 0% 5%;           /* #0C0C0C - bg */
+    --foreground: 0 0% 90%;          /* #E6E6E6 - text */
+    --card: 220 11% 8%;              /* #121418 - surface */
+    --card-foreground: 0 0% 90%;     /* #E6E6E6 - text */
+    --popover: 216 14% 11%;          /* #171B21 - surface2 */
+    --popover-foreground: 0 0% 90%;  /* #E6E6E6 - text */
+    --primary: 217 91% 60%;          /* #2563EB - AI blue from */
+    --primary-foreground: 255 255 255;
+    --secondary: 207 37% 16%;        /* #1A2A3A - accent */
+    --secondary-foreground: 0 0% 90%;
+    --muted: 216 14% 11%;            /* #171B21 - surface2 */
+    --muted-foreground: 220 6% 57%;  /* #8A8F99 - muted */
+    --accent: 207 37% 16%;           /* #1A2A3A - accent */
+    --accent-foreground: 0 0% 90%;
+    --destructive: 0 84% 60%;        /* #EF4444 - danger */
+    --destructive-foreground: 255 255 255;
+    --border: 216 12% 15%;           /* #22262C - line */
+    --input: 216 12% 15%;            /* #22262C - line */
+    --ring: 217 91% 60%;             /* #2563EB - AI blue from */
+    --chart-1: 217 91% 60%;          /* #2563EB - AI blue from */
+    --chart-2: 217 91% 40%;          /* #1E40AF - AI blue to */
+    --chart-3: 142 71% 45%;          /* #22C55E - success */
+    --chart-4: 0 84% 60%;            /* #EF4444 - danger */
+    --chart-5: 38 92% 50%;           /* #F59E0B - warning */
+    --success: 142 71% 45%;          /* #22C55E - success */
+    --success-foreground: 255 255 255;
+    --warning: 38 92% 50%;           /* #F59E0B - warning */
+    --warning-foreground: 255 255 255;
+    --surface2: 216 14% 11%;         /* #171B21 - surface2 */
+    --line2: 213 10% 19%;            /* #2A2F36 - line2 */
+    --accent-hover: 207 37% 23%;     /* #233850 - accentHover */
+    --cta-from: 217 91% 60%;         /* #2563EB - AI blue from */
+    --cta-to: 217 91% 40%;           /* #1E40AF - AI blue to */
+    
+    /* Sidebar tokens - dark */
+    --sidebar-background: 220 11% 8%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 207 37% 16%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 216 12% 15%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Mobile safe area support */
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  .pt-safe {
+    padding-top: env(safe-area-inset-top);
+  }
+  
+  .pl-safe {
+    padding-left: env(safe-area-inset-left);
+  }
+  
+  .pr-safe {
+    padding-right: env(safe-area-inset-right);
+  }
+  
+  /* Prevent zoom on input focus for iOS */
+  @media screen and (max-width: 768px) {
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="tel"],
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
+  }
+  
+  /* Smooth scrolling for mobile */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* Fix for mobile viewport height */
+  .min-h-screen-mobile {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+/* Enhanced Lovable badge hiding rules */
+[data-lovable-badge],
+[data-lovable],
+[data-testid*="lovable"],
+iframe[src*="lovable"],
+div[class*="lovable"],
+a[href*="lovable.dev"]:has(img),
+a[href*="lovable.dev"],
+.lovable-badge,
+.lovable-watermark,
+*:has(> a[href*="lovable.dev"]),
+div:has(> a[href*="Edit in Lovable"]),
+*[class*="edit-in-lovable"],
+*[id*="lovable"],
+button:has(span:contains("Edit")),
+*:contains("Edit in Lovable"),
+*:contains("Made with Lovable"),
+*:contains("Powered by Lovable") {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  left: -9999px !important;
+  top: -9999px !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+/* Target potential badge containers */
+div[style*="position: fixed"],
+div[style*="position: absolute"] {
+  &:has(a[href*="lovable"]) {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+}
+
+/* Additional selectors for common badge patterns */
+*[class*="watermark"],
+*[class*="badge"][class*="edit"],
+*[data-*="edit"],
+button[class*="floating"]:has(*:contains("Edit")) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
